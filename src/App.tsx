@@ -180,7 +180,7 @@ function App() {
 						↗ Linkedin
 					</a>
 				</div>
-				<p className="mt-6 text-center">©2025 Build with ❤️ by me</p>
+				<p className="mt-6 text-center">© 2025-{new Date().getFullYear()} Build with ❤️ by me</p>
 			</footer>
 		</div>
 	);
